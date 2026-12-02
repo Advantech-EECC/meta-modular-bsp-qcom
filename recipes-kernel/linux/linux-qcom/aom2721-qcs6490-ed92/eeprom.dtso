@@ -1,0 +1,6 @@
+/dts-v1/;
+/plugin/;
+
+#define EEPROM2_I2C i2c9
+
+#include "eeprom.dtsi"

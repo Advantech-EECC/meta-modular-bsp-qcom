@@ -3,6 +3,8 @@
 
 #include <dt-bindings/gpio/gpio.h>
 
+// Enabling SPI12 requires firmware changes
+
 &tlmm {
 	qcs6490_spi7_cs0: qcs6490-spi7-cs0-state {
 		pins = "gpio31";

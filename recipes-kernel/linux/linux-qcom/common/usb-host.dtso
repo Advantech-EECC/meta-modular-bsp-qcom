@@ -1,0 +1,23 @@
+// SPDX-License-Identifier: BSD-3-Clause
+/dts-v1/;
+/plugin/;
+
+&usb_1 {
+	dr_mode = "host";
+	status = "okay";
+};
+
+&usb_2 {
+	dr_mode = "host";
+	status = "okay";
+
+	ports {
+		port@0 {
+			status = "disabled";
+		};
+	};
+};
+
+&usb_1_hsphy { status = "okay"; };
+&usb_1_qmpphy { status = "okay"; };
+&usb_2_hsphy { status = "okay"; };

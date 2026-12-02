@@ -1,0 +1,3 @@
+#include "kodiak-el2.dtso"
+
+&wifi { status = "disabled"; };

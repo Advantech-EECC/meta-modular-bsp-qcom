@@ -1,0 +1,6 @@
+/dts-v1/;
+/plugin/;
+
+#define LT9611_I2C i2c3
+
+#include "hdmi.dtsi"

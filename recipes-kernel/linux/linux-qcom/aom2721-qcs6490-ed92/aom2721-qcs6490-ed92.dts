@@ -1,0 +1,21 @@
+/dts-v1/;
+
+#include "qcs6490-base.dtsi"
+
+/ {
+	model = "Advantech AOM-2721 QCS6490 A1";
+	compatible = "advantech,aom2721", "qcom,qcs6490-rb3gen2", "qcom,qcm6490";
+
+	board {
+		board-type = "AOM-2721 A1\n";
+	};
+
+	aliases {
+		serial0 = &uart5;
+		serial1 = &uart6;
+		serial2 = &uart10;
+		serial3 = &uart11;
+		serial4 = &uart13;
+		rtc1 = &pmk8350_rtc;
+	};
+};

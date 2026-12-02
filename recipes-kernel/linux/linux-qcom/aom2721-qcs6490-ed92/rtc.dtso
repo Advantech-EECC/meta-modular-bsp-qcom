@@ -1,0 +1,6 @@
+/dts-v1/;
+/plugin/;
+
+#define RTC_IRQ_GPIO 34
+
+#include "rtc.dtsi"
